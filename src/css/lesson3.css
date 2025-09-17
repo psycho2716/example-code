@@ -1,0 +1,234 @@
+/* Lesson 3: Component Composition */
+.lesson3-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.lesson3-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.lesson3-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+  background: linear-gradient(135deg, #8b5cf6 0%, #ec4899 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.lesson3-subtitle {
+  font-size: 18px;
+  color: #6b7280;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.lesson3-demo-section {
+  background-color: #faf5ff;
+  border: 1px solid #a855f7;
+  border-radius: 16px;
+  padding: 32px;
+  margin-bottom: 32px;
+  box-shadow: 0 4px 6px -1px rgba(168, 85, 247, 0.1);
+}
+
+.lesson3-demo-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 24px 0;
+  color: #581c87;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lesson3-comments-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.lesson3-comment-card {
+  background: white;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  transition: all 0.2s ease;
+}
+
+.lesson3-comment-card:hover {
+  border-color: #a855f7;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(168, 85, 247, 0.1);
+}
+
+.lesson3-user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.lesson3-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #a855f7;
+}
+
+.lesson3-user-details {
+  flex: 1;
+}
+
+.lesson3-user-name {
+  font-weight: 600;
+  font-size: 16px;
+  color: #374151;
+  margin: 0 0 4px 0;
+}
+
+.lesson3-user-role {
+  font-size: 12px;
+  color: #a855f7;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+.lesson3-comment-text {
+  margin: 0;
+  color: #4b5563;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+.lesson3-benefits-section {
+  background-color: #ecfdf5;
+  border: 1px solid #10b981;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.lesson3-benefits-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 20px 0;
+  color: #065f46;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lesson3-benefits-list {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lesson3-benefit-item {
+  background: white;
+  border: 1px solid #34d399;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.lesson3-benefit-icon {
+  width: 40px;
+  height: 40px;
+  background: #10b981;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.lesson3-benefit-text {
+  color: #065f46;
+  font-weight: 500;
+  font-size: 15px;
+  margin: 0;
+}
+
+.lesson3-architecture-diagram {
+  background: #f8fafc;
+  border: 2px dashed #cbd5e1;
+  border-radius: 12px;
+  padding: 24px;
+  margin: 24px 0;
+  text-align: center;
+}
+
+.lesson3-diagram-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #64748b;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.lesson3-component-tree {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.lesson3-component-box {
+  background: white;
+  border: 2px solid #a855f7;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-weight: 500;
+  color: #581c87;
+  font-size: 14px;
+}
+
+.lesson3-component-box.parent {
+  border-color: #ec4899;
+  color: #be185d;
+}
+
+.lesson3-component-box.child {
+  border-color: #06b6d4;
+  color: #0e7490;
+}
+
+.lesson3-tree-connector {
+  width: 2px;
+  height: 16px;
+  background: #cbd5e1;
+}
+
+@media (max-width: 768px) {
+  .lesson3-container {
+    padding: 24px 16px;
+  }
+  
+  .lesson3-user-info {
+    gap: 8px;
+  }
+  
+  .lesson3-avatar {
+    width: 40px;
+    height: 40px;
+  }
+}

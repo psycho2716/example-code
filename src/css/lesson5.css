@@ -1,0 +1,252 @@
+/* Lesson 5: State & useEffect */
+.lesson5-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.lesson5-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.lesson5-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.lesson5-subtitle {
+  font-size: 18px;
+  color: #6b7280;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.lesson5-demo-section {
+  background-color: #f0fdf4;
+  border: 1px solid #10b981;
+  border-radius: 16px;
+  padding: 32px;
+  margin-bottom: 32px;
+  box-shadow: 0 4px 6px -1px rgba(16, 185, 129, 0.1);
+}
+
+.lesson5-demo-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 24px 0;
+  color: #065f46;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lesson5-counter-card {
+  background: white;
+  border: 2px solid #10b981;
+  border-radius: 12px;
+  padding: 32px;
+  text-align: center;
+  max-width: 400px;
+  margin: 0 auto;
+  transition: all 0.2s ease;
+}
+
+.lesson5-counter-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(16, 185, 129, 0.15);
+}
+
+.lesson5-count-display {
+  font-size: 48px;
+  font-weight: 700;
+  color: #065f46;
+  margin: 0 0 8px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.lesson5-count-label {
+  font-size: 16px;
+  color: #059669;
+  font-weight: 500;
+  margin: 0 0 24px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.lesson5-button-group {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.lesson5-counter-button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 120px;
+}
+
+.lesson5-counter-button.increment {
+  background: #10b981;
+  color: white;
+}
+
+.lesson5-counter-button.increment:hover {
+  background: #059669;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(16, 185, 129, 0.3);
+}
+
+.lesson5-counter-button.decrement {
+  background: transparent;
+  color: #10b981;
+  border: 2px solid #10b981;
+}
+
+.lesson5-counter-button.decrement:hover {
+  background: #10b981;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.lesson5-counter-button.reset {
+  background: #6b7280;
+  color: white;
+}
+
+.lesson5-counter-button.reset:hover {
+  background: #4b5563;
+  transform: translateY(-2px);
+}
+
+.lesson5-effect-indicator {
+  background: #fef3c7;
+  border: 1px solid #f59e0b;
+  border-radius: 8px;
+  padding: 12px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.lesson5-effect-text {
+  font-size: 14px;
+  color: #92400e;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.lesson5-concepts-section {
+  background-color: #fef7ff;
+  border: 1px solid #a855f7;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.lesson5-concepts-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 20px 0;
+  color: #581c87;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lesson5-concepts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.lesson5-concept-item {
+  background: white;
+  border: 1px solid #c084fc;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.lesson5-concept-item h4 {
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #581c87;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lesson5-concept-list {
+  margin: 0;
+  padding-left: 16px;
+  color: #7c3aed;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.lesson5-concept-list li {
+  margin-bottom: 6px;
+}
+
+.lesson5-code-example {
+  background: #1f2937;
+  color: #f9fafb;
+  padding: 16px;
+  border-radius: 8px;
+  font-family: 'Fira Code', 'Consolas', monospace;
+  font-size: 14px;
+  margin: 16px 0;
+  overflow-x: auto;
+}
+
+.lesson5-code-keyword {
+  color: #8b5cf6;
+  font-weight: 600;
+}
+
+.lesson5-code-function {
+  color: #10b981;
+}
+
+.lesson5-code-string {
+  color: #fbbf24;
+}
+
+@media (max-width: 768px) {
+  .lesson5-container {
+    padding: 24px 16px;
+  }
+  
+  .lesson5-concepts-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .lesson5-button-group {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .lesson5-counter-button {
+    width: 100%;
+    max-width: 200px;
+  }
+}

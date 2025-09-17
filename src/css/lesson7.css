@@ -1,0 +1,267 @@
+/* Lesson 7: Debugging & Error Boundaries */
+.lesson7-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.lesson7-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.lesson7-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.lesson7-subtitle {
+  font-size: 18px;
+  color: #6b7280;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.lesson7-demo-section {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 32px;
+  margin-bottom: 32px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.lesson7-demo-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 24px 0;
+  color: #374151;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lesson7-button-group {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.lesson7-trigger-button {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: white;
+}
+
+.lesson7-trigger-button:not(:disabled) {
+  background-color: #ef4444;
+  box-shadow: 0 2px 4px rgba(239, 68, 68, 0.2);
+}
+
+.lesson7-trigger-button:not(:disabled):hover {
+  background-color: #dc2626;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(239, 68, 68, 0.3);
+}
+
+.lesson7-trigger-button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.lesson7-reset-button {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  border: 2px solid #10b981;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: transparent;
+  color: #10b981;
+  transition: all 0.2s ease;
+}
+
+.lesson7-reset-button:hover {
+  background-color: #10b981;
+  color: white;
+  transform: translateY(-1px);
+}
+
+.lesson7-boundary-container {
+  padding: 24px;
+  border: 2px dashed #d1d5db;
+  border-radius: 12px;
+  background-color: white;
+  position: relative;
+}
+
+.lesson7-boundary-label {
+  position: absolute;
+  top: -12px;
+  left: 16px;
+  background-color: #f8fafc;
+  padding: 4px 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #6b7280;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+}
+
+.lesson7-error-boundary {
+  padding: 24px;
+  border: 2px solid #ef4444;
+  border-radius: 12px;
+  background-color: #fef2f2;
+  color: #991b1b;
+  margin: 16px 0;
+}
+
+.lesson7-error-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.lesson7-error-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: #ef4444;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.lesson7-error-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #991b1b;
+}
+
+.lesson7-error-details {
+  white-space: pre-wrap;
+  background-color: #fee2e2;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #fecaca;
+  font-size: 14px;
+  font-family: monospace;
+}
+
+.lesson7-error-summary {
+  cursor: pointer;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #7f1d1d;
+}
+
+.lesson7-buggy-component {
+  padding: 16px;
+  background-color: #f0f9ff;
+  border: 2px solid #0ea5e9;
+  border-radius: 8px;
+  color: #0c4a6e;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.lesson7-success-icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #0ea5e9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.lesson7-success-text {
+  font-weight: 500;
+}
+
+.lesson7-tips-section {
+  background-color: #fefce8;
+  border: 1px solid #fde047;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.lesson7-tips-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 20px 0;
+  color: #92400e;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lesson7-tips-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.lesson7-tip-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16px;
+  background-color: white;
+  border-radius: 8px;
+  border: 1px solid #fbbf24;
+}
+
+.lesson7-tip-icon {
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.lesson7-tip-content h5 {
+  margin: 0 0 4px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #92400e;
+}
+
+.lesson7-tip-content p {
+  margin: 0;
+  font-size: 14px;
+  color: #a16207;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .lesson7-container {
+    padding: 24px 16px;
+  }
+  
+  .lesson7-button-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

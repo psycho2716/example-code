@@ -1,0 +1,280 @@
+/* Lesson 6: Forms & Events */
+.lesson6-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.lesson6-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.lesson6-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+  background: linear-gradient(135deg, #ec4899 0%, #be185d 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.lesson6-subtitle {
+  font-size: 18px;
+  color: #6b7280;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.lesson6-demo-section {
+  background-color: #fdf2f8;
+  border: 1px solid #ec4899;
+  border-radius: 16px;
+  padding: 32px;
+  margin-bottom: 32px;
+  box-shadow: 0 4px 6px -1px rgba(236, 72, 153, 0.1);
+}
+
+.lesson6-demo-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 24px 0;
+  color: #831843;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lesson6-form-container {
+  background: white;
+  border: 2px solid #f9a8d4;
+  border-radius: 12px;
+  padding: 28px;
+  margin-bottom: 24px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.lesson6-form {
+  display: grid;
+  gap: 20px;
+}
+
+.lesson6-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lesson6-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #831843;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lesson6-label-badge {
+  background: #ec4899;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.lesson6-input {
+  padding: 12px 16px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: all 0.2s ease;
+}
+
+.lesson6-input:focus {
+  outline: none;
+  border-color: #ec4899;
+  box-shadow: 0 0 0 3px rgba(236, 72, 153, 0.1);
+}
+
+.lesson6-input.error {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.lesson6-button-group {
+  display: flex;
+  gap: 12px;
+}
+
+.lesson6-button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex: 1;
+}
+
+.lesson6-button.primary {
+  background: #ec4899;
+  color: white;
+}
+
+.lesson6-button.primary:hover {
+  background: #be185d;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(236, 72, 153, 0.3);
+}
+
+.lesson6-button.secondary {
+  background: transparent;
+  color: #ec4899;
+  border: 2px solid #ec4899;
+}
+
+.lesson6-button.secondary:hover {
+  background: #ec4899;
+  color: white;
+  transform: translateY(-1px);
+}
+
+.lesson6-error-message {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  padding: 12px;
+  color: #dc2626;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lesson6-success-card {
+  background: #f0fdf4;
+  border: 2px solid #10b981;
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 20px;
+}
+
+.lesson6-success-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #065f46;
+  margin: 0 0 16px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lesson6-success-data {
+  display: grid;
+  gap: 12px;
+}
+
+.lesson6-data-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  background: white;
+  border: 1px solid #6ee7b7;
+  border-radius: 6px;
+}
+
+.lesson6-data-label {
+  font-weight: 600;
+  color: #047857;
+  min-width: 60px;
+}
+
+.lesson6-data-value {
+  color: #065f46;
+  flex: 1;
+}
+
+.lesson6-tips-section {
+  background-color: #fff7ed;
+  border: 1px solid #fb923c;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.lesson6-tips-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 20px 0;
+  color: #9a3412;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lesson6-tips-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.lesson6-tip-item {
+  background: white;
+  border: 1px solid #fdba74;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.lesson6-tip-icon {
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.lesson6-tip-content h5 {
+  margin: 0 0 4px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #9a3412;
+}
+
+.lesson6-tip-content p {
+  margin: 0;
+  font-size: 14px;
+  color: #c2410c;
+  line-height: 1.5;
+}
+
+.lesson6-code-highlight {
+  background: #fb923c;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'Fira Code', 'Consolas', monospace;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .lesson6-container {
+    padding: 24px 16px;
+  }
+  
+  .lesson6-form-container {
+    padding: 20px;
+  }
+  
+  .lesson6-button-group {
+    flex-direction: column;
+  }
+}
